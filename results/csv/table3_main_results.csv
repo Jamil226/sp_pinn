@@ -1,0 +1,2 @@
+System,Method,Final total loss,Final L_r,Final L_b,Final L_s,ViolRate,Mean positive stability residual,Relative L2 trajectory error
+linear_stable,SP-PINN,0.00011005737906089053,9.72494890447706e-05,1.2807889106625225e-05,2.2478685579585544e-12,0.328125,0,0.020392946315026205

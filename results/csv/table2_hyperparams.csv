@@ -1,0 +1,2 @@
+Model,Hidden layers,Width,Activation,Epochs,Learning rate,lambda_r,lambda_b,lambda_s,alpha
+SP-PINN,3,32,tanh,500,0.001,1.0,1.0,1.0,0.5

@@ -1,0 +1,6 @@
+system: linear_stable
+rhs: linear_stable_rhs
+interval: [0, 10]
+u0: [1.0, 0.0]
+dim: 2
+stiff: false

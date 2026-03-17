@@ -1,0 +1,2 @@
+System,Governing equation,Time interval,Initial condition,Dimension,Stiff / non-stiff
+linear_stable,du/dt = Au,"[0, 10]","[1.0, 0.0]",2,non-stiff

@@ -1,0 +1,6 @@
+system: vanderpol
+rhs: vanderpol_rhs
+interval: [0, 20]
+u0: [2.0, 0.0]
+dim: 2
+stiff: true

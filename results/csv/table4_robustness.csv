@@ -1,0 +1,2 @@
+System,Method,Mean Rel-L2,Std Rel-L2,Mean ViolRate,Std ViolRate
+linear_stable,SP-PINN,0.020392946315026205,0,0.328125,0

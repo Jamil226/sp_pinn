@@ -1,0 +1,6 @@
+system: lotka_volterra
+rhs: lotka_volterra_rhs
+interval: [0, 20]
+u0: [1.5, 1.0]
+dim: 2
+stiff: false
